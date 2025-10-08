@@ -1,7 +1,6 @@
 {
   "name": "byway-admin-dashboard",
-  "homepage": "https://github.com/fadyayad016/admin-algoriza-internship2025--EXFS52--FE-byway-admin",
-  "private": true,
+"homepage": "https://fadyayad016.github.io/admin-algoriza-internship2025--EXFS52--FE-byway-admin/",  "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
