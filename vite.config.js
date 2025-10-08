@@ -10,4 +10,6 @@ export default defineConfig({
     react()
   ],
 
+  base:"/admin-algoriza-internship2025--EXFS52--FE-byway-admin"
+
 })
